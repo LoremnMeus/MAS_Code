@@ -1,0 +1,14 @@
+.env*
+__pycache__/
+.venv/
+outputs/
+data/
+reports/
+*.jsonl
+*.xlsx
+*.docx
+*.csv
+*.json
+*.log
+*.pdf
+*.zip
